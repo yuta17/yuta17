@@ -1,27 +1,21 @@
-![Yuta Hasada — Rails Engineer, Tokyo](./assets/rails-header.svg)
+![Yuta Hasada — AI-assisted development / Rails Tech Lead](./assets/rails-header.svg)
 
-東京を拠点に活動するフリーランスのエンジニアです。**Ruby on Rails** を軸に、API の設計からフロントエンドの移行、データ分析基盤の構築まで手がけてきました。
+**AI エージェントと一緒に、どう設計し、どうレビューするか。**  
+今いちばん力を入れているテーマです。2017年から Rails を中心に、金融システムの開発やチームのリードに携わってきました。
 
-[職務経歴書](https://github.com/yuta17/cv_public)　／　[Zenn](https://zenn.dev/hassan)　／　[Qiita](https://qiita.com/Hassan)
+## AI とどう開発しているか
+
+- **設計**　Claude に要件から設計案を出してもらい、既存の仕組みや運用負荷を踏まえて、どの案を採るか決めます。
+- **実装**　Codex や Cursor にコードとテストの生成を任せます。判断の基準は `AGENTS.md` に、PR 作成や CI 確認の手順は Skills にまとめています。
+- **レビュー**　別のモデルにも差分を読ませます。特にデータの整合性に関わる変更は、再実行や同時更新で何が起こるかを自分で検証します。
 
 ## これまでの仕事
 
-- **暗号資産取引所** で、フロントエンドを Rails の ERB と CoffeeScript から Next.js に移行するプロジェクトをリードしました。
-- **NFT マーケットプレイス** で、オファー機能と在庫管理機能の仕様を詰め、Rails と Nuxt.js で設計・実装しました。
-- **CAMPFIRE** で、ログインせずに支援できる機能を開発。その後は SRE として、社内でのデータ分析に使う基盤を構築しました。
+金融サービスでは、**3名のチームを率いて取引画面を Rails から Next.js に移行**しました。教育サービスでは、納期に合わせて構成を見直し、担当範囲を期日内に実装しました。
 
-## 技術記事
+今後は、AI を活用した設計やレビューの手順を、チームで共有して改善できる仕組みにしていきたいです。
 
-| テーマ | 実際に取り組んだこと |
-| --- | --- |
-| [分析用データのマスキング](https://qiita.com/Hassan/items/065dd6bd3c123e1a6092) | 社内でデータを分析できる人を増やすため、Digdag・Embulk・Fargate で機密情報をマスクする仕組みを構築 |
-| [Rails 5.1 から 5.2 への移行](https://note.com/campfire_dev/n/nb5969d388fd3) | 依存ライブラリの更新からテストの修正、リリース前の動作確認まで |
-| [Rails に Webpack と Vue.js を導入](https://note.com/campfire_dev/n/n1686059962b5) | 既存の Rails アプリに Vue.js を組み込むための技術選定と設定 |
-
-## 公開コード
-
-- [**fireauth**](https://github.com/yuta17/fireauth) · Ruby ─ Firebase の ID トークンからユーザー情報を取得する gem。[実装を読む](https://github.com/yuta17/fireauth/blob/master/lib/fireauth/authentication.rb)
-- [**gobulk**](https://github.com/yuta17/gobulk) · Go ─ 分析用やステージング用に MySQL のスキーマとデータを複製するツール。[使用例を見る](https://github.com/yuta17/gobulk/blob/master/example/main.go)
+**[職務経歴書を見る →](https://github.com/yuta17/cv_public)**
 
 <details>
 <summary>GitHub の活動と使用言語</summary>
