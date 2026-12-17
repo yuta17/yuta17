@@ -4,8 +4,11 @@ I build web apps with **Ruby on Rails** and **TypeScript**. I use **GPT and Code
 
 ### Selected work
 
-- **Trading platform** — Led a team of three through a migration from Rails views and CoffeeScript to Next.js.
-- **Education platform** — Simplified the API and background job design by building on the existing Rails stack.
+**Financial systems**  
+I design and build features for a trading platform. My focus is keeping transaction records and balances consistent, even when operations overlap or need to be retried after a failure.
+
+**Education**  
+I designed the Rails backend for a new product on a tight deadline. I simplified the proposed architecture and kept changes to the existing product to a minimum. We shipped on time without major bugs.
 
 ### Stack
 
