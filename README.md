@@ -2,13 +2,17 @@
 
 I build web apps with **Ruby on Rails** and **TypeScript**. I use **GPT and Codex** for development and code review.
 
-### Selected work
+### Engineering experience
 
-**Financial systems**  
-I design and build features for a trading platform. My focus is keeping transaction records and balances consistent, even when operations overlap or need to be retried after a failure.
+#### Financial systems and team leadership
 
-**Education**  
-I designed the Rails backend for a new product on a tight deadline. I simplified the proposed architecture and kept changes to the existing product to a minimum. We shipped on time without major bugs.
+I design and build features for a trading platform. I make sure transaction records and balances stay consistent when updates run concurrently or a failed operation is retried.
+
+I also **led a team of three** through the migration of the trading interface from Rails views and CoffeeScript to Next.js.
+
+#### Launching a new educational platform
+
+I **led the design and development of the Rails backend** for a new educational platform. The original design put the launch date at risk. I simplified the API and background jobs while keeping changes to the existing product to a minimum. We launched on schedule without major issues.
 
 ### Stack
 
