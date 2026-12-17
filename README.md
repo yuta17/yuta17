@@ -1,16 +1,16 @@
 ![Yuta Hasada · Software Engineer · Building with AI · Tokyo, Japan](./assets/rails-header.svg)
 
-I build web apps and developer tools with **GPT and Codex**. Lately, I’ve been using AI agents to automate parts of my own development workflow.
+I build web apps with **Ruby on Rails** and **TypeScript**. I use **GPT and Codex** for development and code review.
 
-### What I’m working on
+### Selected work
 
-- **Developer tools** — packaging pull request preparation and CI checks as reusable Codex skills.
-- **AI code review** — pairing a coding agent with a second model that checks the changes against the requirements.
+- **Pull request reviews** — I’ve used Codex to compare code changes with requirements and run RSpec tests locally.
+- **Financial systems** — I led a team of three that migrated a trading interface from Rails views and CoffeeScript to Next.js.
 
 ### Stack
 
-🧠 **AI**　`GPT` `Codex` `MCP`  
-🛠️ **Backend**　`Ruby` `Rails` `Python`  
-⚡ **Frontend**　`TypeScript` `Next.js`
+🧠 **AI**　`GPT` `Codex`  
+🛠️ **Backend**　`Ruby` `Rails` `MySQL`  
+⚡ **Frontend**　`TypeScript` `Next.js` `Nuxt.js`
 
 [Experience ↗](https://github.com/yuta17/cv_public) · 日本語
