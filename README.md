@@ -1,12 +1,11 @@
 ![Yuta Hasada · Software Engineer · Building with AI · Tokyo, Japan](./assets/rails-header.svg)
 
-I build web apps and developer tools with **GPT and Codex**. Years of working on financial systems taught me to ask **“What happens if this runs twice?”** I bring that question to AI agents, too.
+I build web apps and developer tools with **GPT and Codex**. Lately, I’ve been using AI agents to automate parts of my own development workflow.
 
-### Current focus
+### What I’m working on
 
-- **AI agents** — turning recurring tasks like PR preparation and CI checks into reusable skills.
-- **Code review** — using a second model to challenge an implementation, then checking the edge cases myself.
-- **Side projects** — taking small product ideas from a rough sketch to a working app.
+- **Developer tools** — packaging pull request preparation and CI checks as reusable Codex skills.
+- **AI code review** — pairing a coding agent with a second model that checks the changes against the requirements.
 
 ### Stack
 
