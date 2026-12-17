@@ -4,8 +4,8 @@ I build web apps with **Ruby on Rails** and **TypeScript**. I use **GPT and Code
 
 ### Selected work
 
-- **Pull request reviews** — I’ve used Codex to compare code changes with requirements and run RSpec tests locally.
-- **Financial systems** — I led a team of three that migrated a trading interface from Rails views and CoffeeScript to Next.js.
+- **Trading platform** — Led a team of three through a migration from Rails views and CoffeeScript to Next.js.
+- **Education platform** — Simplified the API and background job design by building on the existing Rails stack.
 
 ### Stack
 
